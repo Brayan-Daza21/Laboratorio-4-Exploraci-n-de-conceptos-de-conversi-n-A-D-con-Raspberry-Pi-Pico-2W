@@ -1,0 +1,8 @@
+t=adc_capture_2{:,1}
+V=adc_capture_2{:,6}
+
+figure
+plot(t,V)
+title('Pulso__1')
+xlabel('Tiempo(s)')
+ylabel('Amplitud(V)')
